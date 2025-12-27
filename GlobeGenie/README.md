@@ -64,3 +64,7 @@ This project is licensed under the MIT License.
 
 ## Contact
 Created by Joynto Ghosh
+
+## Features
+- AI Trip Planning
+- Real-time Chat
