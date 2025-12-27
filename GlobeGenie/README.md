@@ -68,3 +68,6 @@ Created by Joynto Ghosh
 ## Features
 - AI Trip Planning
 - Real-time Chat
+
+## Contact
+Created by Joynto Ghosh
